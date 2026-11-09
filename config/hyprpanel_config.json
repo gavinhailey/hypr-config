@@ -1,0 +1,20 @@
+{
+  "bar.customModules.storage.paths": [
+    "/"
+  ],
+  "theme.font.size": "1rem",
+  "theme.font.weight": 500,
+  "theme.bar.menus.enableShadow": false,
+  "theme.bar.floating": true,
+  "theme.bar.border.location": "none",
+  "theme.bar.enableShadow": false,
+  "theme.bar.outer_spacing": "0.4em",
+  "bar.launcher.autoDetectIcon": false,
+  "bar.workspaces.workspaceMask": false,
+  "bar.workspaces.show_numbered": false,
+  "theme.bar.buttons.volume.enableBorder": false,
+  "bar.volume.label": false,
+  "bar.network.showWifiInfo": false,
+  "bar.notifications.show_total": true,
+  "bar.notifications.hideCountWhenZero": false
+}
