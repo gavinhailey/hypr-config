@@ -1,0 +1,10 @@
+-- Portals and systemd/dbus environment import are handled by Hyprland itself now.
+hl.on("hyprland.start", function()
+    hl.exec_cmd("systemctl --user start hypridle hyprpolkitagent wob.socket")
+    hl.exec_cmd("hyprpaper")
+    hl.exec_cmd("waybar")
+    hl.exec_cmd("nm-applet --indicator")
+    hl.exec_cmd("wl-paste --type text --watch cliphist store")
+    hl.exec_cmd("wl-paste --type image --watch cliphist store")
+    hl.exec_cmd("openrgb -p default")
+end)
