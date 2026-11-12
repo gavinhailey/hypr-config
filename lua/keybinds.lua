@@ -24,7 +24,7 @@ hl.bind(mod .. " + SHIFT + M", hl.dsp.exit(), { description = "Exit Hyprland" })
 
 -- Window state
 hl.bind(mod .. " + Q", hl.dsp.window.close(), { description = "Close window" })
-hl.bind(mod .. " + V", hl.dsp.window.float(), { description = "Toggle floating" })
+hl.bind(mod .. " + D", hl.dsp.window.float(), { description = "Toggle floating" })
 hl.bind(mod .. " + F", hl.dsp.window.fullscreen(), { description = "Toggle fullscreen" })
 hl.bind(mod .. " + Y", hl.dsp.window.pin(), { description = "Pin window to all workspaces" })
 hl.bind(mod .. " + J", hl.dsp.layout("togglesplit"), { description = "Toggle dwindle split" })
