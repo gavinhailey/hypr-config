@@ -39,6 +39,7 @@ hl.workspace_rule({ workspace = "1", monitor = defaults.primary_monitor, default
 hl.workspace_rule({ workspace = "4", monitor = defaults.secondary_monitor, default = true })
 hl.workspace_rule({ workspace = "r[1-3]", monitor = defaults.primary_monitor })
 hl.workspace_rule({ workspace = "r[4-7]", monitor = defaults.secondary_monitor })
+hl.workspace_rule({ workspace = "s[true]", gaps_out = { top = 144, right = 256, bottom = 144, left = 256 } }) -- replaces dwindle.special_scale_factor = 0.8 at 2560x1440
 
 hl.layer_rule({ match = { namespace = "logout_dialog" }, animation = "slide top" })
 hl.layer_rule({ match = { namespace = "waybar" }, animation = "slide down", blur = true })
