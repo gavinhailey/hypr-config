@@ -15,7 +15,7 @@ hl.config({
 
     decoration = {
         rounding = 4,
-        blur = { size = 15, passes = 5 },
+        blur = { size = 6, passes = 3 },
         shadow = { enabled = false },
     },
 

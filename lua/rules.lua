@@ -25,7 +25,6 @@ hl.window_rule({
 })
 
 hl.window_rule({ match = { class = "^(discord)$" }, opacity = "0.96" })
-hl.window_rule({ match = { class = "^(Alacritty)$" }, animation = "slide right" })
 hl.window_rule({ match = { class = "^(firefox)$" }, no_blur = true })
 
 hl.window_rule({
