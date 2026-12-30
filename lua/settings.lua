@@ -55,6 +55,9 @@ hl.config({
         vrr = 2,
     },
 
+    -- capitaine-cursors has no hyprcursor build; use the XCursor theme
+    cursor = { enable_hyprcursor = false },
+
     render = { direct_scanout = true },
 
     binds = {
